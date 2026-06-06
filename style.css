@@ -1,0 +1,82 @@
+.container {
+  padding-top: 80px;
+}
+section {
+  padding-top: 85px;
+}
+.ncyu {
+  padding-top: 50px;
+}
+/*section#s1 {
+  background-color: rgba(123, 123, 123, 0.2);
+}*/
+/* 40px */
+.toTop-arrow {
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 33%;
+  opacity: 0.6;
+  background: #000;
+  cursor: pointer;
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  display: none;
+}
+.toTop-arrow::before,
+.toTop-arrow::after {
+  width: 18px;
+  height: 5px;
+  border-radius: 3px;
+  background: #f90;
+  position: absolute;
+  content: "";
+}
+.toTop-arrow::before {
+  transform: rotate(-45deg) translate(0, -50%);
+  left: 0.5rem;
+}
+.toTop-arrow::after {
+  transform: rotate(45deg) translate(0, -50%);
+  right: 0.5rem;
+}
+.toTop-arrow:focus {
+  outline: none;
+}
+.carousel-item {
+  height: 90vh;
+}
+.carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+#hero {
+  padding: 80px 20px;
+  text-align: center;
+}
+#hero {
+  padding: 80px 20px;
+  text-align: center;
+}
+#hero h1 {
+  font-size: 60px;
+  font-weight: bold;
+  color: #666;
+}
+#hero h4 {
+  color: #888;
+}
+#hero p {
+  color: #888;
+}
+.card {
+  border: none;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-10px);
+}
